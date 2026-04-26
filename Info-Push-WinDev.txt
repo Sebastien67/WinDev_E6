@@ -1,0 +1,46 @@
+Résumé : Mettre un projet WinDev sur GitHub
+
+1️⃣ Préparer le projet WinDev
+Assure-toi que tous les fichiers importants sont dans le dossier du projet (.wdp, .wdl, .wdx, .wdv, images…).
+Exclure les fichiers générés automatiquement (.exe, .dll, .wdk, .bak) via un .gitignore.
+
+2️⃣ Intégration Git native dans WinDev
+Menu : Projet → Gestionnaire de versions → Gérer Git.
+Si le projet n’a pas de dépôt Git : Créer un dépôt Git local.
+Configure les informations utilisateur :
+Nom : ton pseudo GitHub (Sebastien67)
+Email : l’email lié à ton compte GitHub
+Locale : locale au projet ou globale (selon si tu veux que ça s’applique à tous les projets sur le PC).
+
+3️⃣ Lier le projet à GitHub
+Crée un dépôt vide sur GitHub : https://github.com/Sebastien67/WinDev_E6
+Ajoute .git à la fin :
+https://github.com/Sebastien67/WinDev_E6.git
+Dans WinDev : Ajouter un dépôt distant et coller ce lien.
+
+4️⃣ Générer un Personal Access Token GitHub
+Menu GitHub : Settings → Developer settings → Personal Access Tokens → Tokens (classic) → Generate new token
+Expiration : 30 ou 90 jours (recommandé)
+Scopes : cocher uniquement repo (lecture/écriture sur le dépôt)
+Copier le token (ne sera plus affiché après génération)
+Le token est située dans Options --> Developer Settings
+
+5️⃣ Authentification dans WinDev
+Login : ton pseudo GitHub (Sebastien67)
+Mot de passe : le token GitHub généré
+
+6️⃣ Premier commit et push
+Menu : Gestionnaire de versions → Commit
+Sélectionner tous les fichiers du projet
+Message de commit : "Premier commit du projet WinDev_E6"
+Commit → puis Push pour envoyer sur GitHub
+Vérifier sur GitHub que les fichiers sont en ligne
+
+7️⃣ Vérification et usage régulier
+Branch principale : master (WinDev utilise cette branche par défaut)
+À chaque modification :
+Commit dans WinDev
+Push sur GitHub
+Pour travailler avec d’autres ou tester : créer des branches secondaires (optionnel)
+
+Conseil pratique : Toujours garder .gitignore à jour pour ne pas pousser les fichiers générés par WinDev.
