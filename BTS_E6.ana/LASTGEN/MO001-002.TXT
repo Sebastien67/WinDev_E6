@@ -1,0 +1,8 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+Utilisateur		TAR	136	nouvelle taille enregistrement : 136
+Utilisateur		TYPE		Le type de la table est passé de Connecteur Natif / Autre Connecteur OLE DB à HFSQL
+Utilisateur		FCNX-	Database	
+Signalement		TAR	272	nouvelle taille enregistrement : 272
+Signalement		TYPE		Le type de la table est passé de Connecteur Natif / Autre Connecteur OLE DB à HFSQL
+Signalement		FCNX-	Database	
+DataBase		CNX+		

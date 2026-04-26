@@ -1,0 +1,4 @@
+//MO020-021.TXT ANA00020 TO ANA00021
+Utilisateur		TAR	397	nouvelle taille enregistrement : 397
+Utilisateur		IDE+*		table avec identifiant
+Utilisateur	IDUtilisateur	CNW	Identifiant automatique (8 octets)$Entier sur 4 octets	la rubrique IDUtilisateur a pour nouveau type Identifiant automatique (8 oct

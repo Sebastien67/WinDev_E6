@@ -1,0 +1,34 @@
+//MO021-022.TXT ANA00021 TO ANA00022
+Utilisateur		TAR	703	nouvelle taille enregistrement : 703
+Utilisateur	Email	CNW	Chaîne Unicode$Chaîne	la rubrique Email a pour nouveau type Chaîne Unicode
+Utilisateur	Nom	CNW	Chaîne Unicode$Chaîne	la rubrique Nom a pour nouveau type Chaîne Unicode
+Utilisateur	Role	CNW	Chaîne Unicode$Chaîne	la rubrique Role a pour nouveau type Chaîne Unicode
+Utilisateur	Bloquer_Date	CNW	Chaîne Unicode$Chaîne	la rubrique Bloquer_Date a pour nouveau type Chaîne Unicode
+Utilisateur	Date_Creation	CNW	Chaîne Unicode$Chaîne	la rubrique Date_Creation a pour nouveau type Chaîne Unicode
+Utilisateur	DateMiseAJour	CNW	Chaîne Unicode$Chaîne	la rubrique DateMiseAJour a pour nouveau type Chaîne Unicode
+Signalement		TAR	1162	nouvelle taille enregistrement : 1162
+Signalement	Libelle	CNW	Chaîne Unicode$Chaîne	la rubrique Libelle a pour nouveau type Chaîne Unicode
+Signalement	description	CNW	Chaîne Unicode$Chaîne	la rubrique description a pour nouveau type Chaîne Unicode
+Signalement	commentaire	CNW	Chaîne Unicode$Chaîne	la rubrique commentaire a pour nouveau type Chaîne Unicode
+Signalement	status	CNW	Chaîne Unicode$Chaîne	la rubrique status a pour nouveau type Chaîne Unicode
+Signalement	is_anonymous	CNW	Chaîne Unicode$Chaîne	la rubrique is_anonymous a pour nouveau type Chaîne Unicode
+Signalement	CodeTraque	CNW	Chaîne Unicode$Chaîne	la rubrique CodeTraque a pour nouveau type Chaîne Unicode
+Signalement	Categorie	CNW	Chaîne Unicode$Chaîne	la rubrique Categorie a pour nouveau type Chaîne Unicode
+Signalement	DateMiseAJour	CNW	Chaîne Unicode$Chaîne	la rubrique DateMiseAJour a pour nouveau type Chaîne Unicode
+Signalement	Clos_Par	CNW	Chaîne Unicode$Chaîne	la rubrique Clos_Par a pour nouveau type Chaîne Unicode
+Signalement	Clos_Raison	CNW	Chaîne Unicode$Chaîne	la rubrique Clos_Raison a pour nouveau type Chaîne Unicode
+Signalement	Urgence	CNW	Chaîne Unicode$Chaîne	la rubrique Urgence a pour nouveau type Chaîne Unicode
+TicketMessage		TAR	242	nouvelle taille enregistrement : 242
+TicketMessage	Contenue	CNW	Chaîne Unicode$Chaîne	la rubrique Contenue a pour nouveau type Chaîne Unicode
+TicketMessage	is_anonymous	CNW	Chaîne Unicode$Chaîne	la rubrique is_anonymous a pour nouveau type Chaîne Unicode
+Attachement		TAR	357	nouvelle taille enregistrement : 357
+Attachement	NomFichier	CNW	Chaîne Unicode$Chaîne	la rubrique NomFichier a pour nouveau type Chaîne Unicode
+Attachement	CheminDaccees	CNW	Chaîne Unicode$Chaîne	la rubrique CheminDaccees a pour nouveau type Chaîne Unicode
+Attachement	mime_type	CNW	Chaîne Unicode$Chaîne	la rubrique mime_type a pour nouveau type Chaîne Unicode
+Log		TAR	647	nouvelle taille enregistrement : 647
+Log	Action	CNW	Chaîne Unicode$Chaîne	la rubrique Action a pour nouveau type Chaîne Unicode
+Log	EntiterType	CNW	Chaîne Unicode$Chaîne	la rubrique EntiterType a pour nouveau type Chaîne Unicode
+Log	IDEntiterType	CNW	Chaîne Unicode$Chaîne	la rubrique IDEntiterType a pour nouveau type Chaîne Unicode
+Log	AncienneData	CNW	Chaîne Unicode$Chaîne	la rubrique AncienneData a pour nouveau type Chaîne Unicode
+Log	NouvelleData	CNW	Chaîne Unicode$Chaîne	la rubrique NouvelleData a pour nouveau type Chaîne Unicode
+Log	IP	CNW	Chaîne Unicode$Chaîne	la rubrique IP a pour nouveau type Chaîne Unicode

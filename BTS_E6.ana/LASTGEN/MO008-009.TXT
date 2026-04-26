@@ -1,0 +1,3 @@
+//MO008-009.TXT ANA00008 TO ANA00009
+Signalement		TAR	601	nouvelle taille enregistrement : 601
+Signalement	Urgence	RUB+		Urgence est une nouvelle rubrique

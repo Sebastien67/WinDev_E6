@@ -1,0 +1,6 @@
+//MO007-008.TXT ANA00007 TO ANA00008
+Signalement	DateMiseAJour	NNR	DernierModification	ATTENTION : la rubrique DernierModification a pour nouveau nom DateMiseAJour
+Message	IDUtilisateur	RUB+		IDUtilisateur est une nouvelle clé
+Message	IDUtilisateur	RUB-		la rubrique IDUtilisateur est supprimée
+Log		TAR	341	nouvelle taille enregistrement : 341
+Log	IDEntite	RUB+		IDEntite est une nouvelle clé

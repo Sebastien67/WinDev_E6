@@ -1,0 +1,21 @@
+//MO004-005.TXT ANA00004 TO ANA00005
+Utilisateur		TAR	440	nouvelle taille enregistrement : 440
+Utilisateur		IDE-*		table sans identifiant
+Utilisateur	IDUtilisateur	CNW	Chaîne$Identifiant automatique (8 octets)	la rubrique IDUtilisateur a pour nouveau type Chaîne
+Utilisateur	Role	RUB+		Role est une nouvelle rubrique
+Utilisateur	NB_Tentaive_CO	RUB+		NB_Tentaive_CO est une nouvelle rubrique
+Utilisateur	Bloquer_Date	RUB+		Bloquer_Date est une nouvelle rubrique
+Utilisateur	Date_Creation	RUB+		Date_Creation est une nouvelle rubrique
+Utilisateur	DateMiseAJour	RUB+		DateMiseAJour est une nouvelle rubrique
+Signalement		TAR	597	nouvelle taille enregistrement : 597
+Signalement	CodeTraque	RUB+		CodeTraque est une nouvelle rubrique
+Signalement	Categorie	RUB+		Categorie est une nouvelle rubrique
+Signalement	CreationDate	RUB+		CreationDate est une nouvelle rubrique
+Signalement	DernierModification	RUB+		DernierModification est une nouvelle rubrique
+Signalement	Clos_Date	RUB+		Clos_Date est une nouvelle rubrique
+Signalement	Clos_Par	RUB+		Clos_Par est une nouvelle rubrique
+Signalement	Clos_Raison	RUB+		Clos_Raison est une nouvelle rubrique
+Signalement	IDUtilisateur	RUB+		IDUtilisateur est une nouvelle clé
+Message		NFI		nouvelle table
+Attachement		NFI		nouvelle table
+Log		NFI		nouvelle table

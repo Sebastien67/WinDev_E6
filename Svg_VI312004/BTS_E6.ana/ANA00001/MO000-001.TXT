@@ -1,0 +1,4 @@
+//MO000-001.TXT ANA00000 TO ANA00001
+Utilisateur		NFI		nouvelle table
+Signalement		NFI		nouvelle table
+Database		CNX+		

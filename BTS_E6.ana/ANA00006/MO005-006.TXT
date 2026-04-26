@@ -1,0 +1,11 @@
+//MO005-006.TXT ANA00005 TO ANA00006
+Utilisateur		TAR	393	nouvelle taille enregistrement : 393
+Utilisateur	IDUtilisateur	CNW	Entier sur 4 octets$Chaîne	la rubrique IDUtilisateur a pour nouveau type Entier sur 4 octets
+Signalement		TAR	550	nouvelle taille enregistrement : 550
+Signalement	IDUtilisateur	CNW	Entier sur 4 octets$Chaîne	la rubrique IDUtilisateur a pour nouveau type Entier sur 4 octets
+Message		TAR	140	nouvelle taille enregistrement : 140
+Message	IDUtilisateur	CNW	Entier sur 4 octets$Chaîne	la rubrique IDUtilisateur a pour nouveau type Entier sur 4 octets
+Attachement		TAR	204	nouvelle taille enregistrement : 204
+Attachement	IDUtilisateur	CNW	Entier sur 4 octets$Chaîne	la rubrique IDUtilisateur a pour nouveau type Entier sur 4 octets
+Log		TAR	337	nouvelle taille enregistrement : 337
+Log	IDUtilisateur	CNW	Entier sur 4 octets$Chaîne	la rubrique IDUtilisateur a pour nouveau type Entier sur 4 octets
